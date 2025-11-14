@@ -1,0 +1,32 @@
+{
+  "name": "studiot-3d-bg",
+  "version": "1.0.0",
+  "description": "A React application with 3D background animations that react to scroll events.",
+  "main": "src/main.jsx",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "serve": "vite preview",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.13",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "vite": "^7.1.12"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.0",
+    "vite-plugin-glsl": "^1.0.0"
+  },
+  "keywords": [
+    "react",
+    "three.js",
+    "3d",
+    "animation",
+    "scroll"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
